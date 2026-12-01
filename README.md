@@ -121,6 +121,7 @@
 
 ## Prototypes
 * [Stitch](https://stitch.withgoogle.com/) - stitch.withgoogle.com
+* [Kite](https://kite.new/) - kite.new | Agent-first design canvas where AI agents (Claude, Cursor, Codex) draw editable UI layers via MCP
 
 ## AI Assistants
 * [01 Light](https://www.openinterpreter.com/01) - openinterpreter.com | The 01 Light is a voice interface for your home computer.
