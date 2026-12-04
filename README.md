@@ -131,6 +131,8 @@
 ## Spreadsheet
 * [Rows](https://rows.com/) - rows.com | Build live data report connected to your sources and automate data analysis with AI.
 
+## Toolkits
+* [Jellykit](https://jellykit.site/i) - jellykit.site | Jellykit: 540+ Free Online Tools, No Upload
 
 ----
 
