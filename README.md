@@ -55,7 +55,7 @@
   - [Veo 2](https://deepmind.google/technologies/veo/veo-2/) - deepmind.google | Our state-of-the-art video generation model
   - [Google Veo 3 Tutorial: Make Cinematic AI Videos with Just a Prompt](https://www.youtube.com/watch?v=IjF5Uun2jrM) - Kevin Stratvert
 * [STARFlow-V](https://starflow-v.github.io/)
-* [Kling](https://openart.ai/video/i2v/kling)
+* [Kling AI](https://kling.ai/) - kling.ai | Generative AI video, image, and motion-control studio (with official remote MCP server at `https://kling.ai/mcp/plugin`)
 * [OpenMontage (Open source)](https://github.com/calesthio/OpenMontage) - openmontage.video
 
 ## World simulation
