@@ -34,6 +34,7 @@
 * [AI Co-scientist](https://blog.google/feed/google-research-ai-co-scientist/) - Google
 * [Copilot Studio](https://copilotstudio.microsoft.com/) - copilotstudio.microsoft.com
 * [Google AI Studio](https://aistudio.google.com/) - aistudio.google.com
+* [Momentum AI Managed Agents](https://agents.needmomentum.com) - agents.needmomentum.com | Managed 24/7 AI operators for lead response, qualification, booking, and CRM workflow automation with human oversight.
 
 ## Browsers
 * [Atlas](https://openai.com/index/introducing-chatgpt-atlas/) - The browser with ChatGPT built in.
